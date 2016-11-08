@@ -1,0 +1,7 @@
+<b>Lennar Homes, LLC and Moss Park Properties complete $50 million acquisition and development deal</b>
+<p></p>
+Lennar Homes, LLC, and Moss Park Properties, LLLP (MPP) have completed an acquisition and development contract for 366 acres and the future development of a new master planned community. This $50 million investment will advance the initial phases of the community with more than 2,000 residential units and supporting retail and commercial development. <a href="http://www.sc-advisors.com/news.php">SC Advisors</a> will serve as the development advisor for  the new community, overseeing all planning and major improvements as well as future transactions for MPP.
+<p></p>
+With more than 40 years of team experience and $2 billion in development and transactions, Orlando based SC Advisors customizes strategies and operating plans to meet clients’ specific business and/or policy objectives and then guides them through every stage of the <a href="http://montyknnar.hatenablog.com/entry/sc-advisors-real-estate-development-owner-s-representation">real estate development</a> process.
+<p></p>
+Founded in 2005, SC Advisors has continued to build on that commitment to serve with a singular objective to understand and deliver for our clients. We are recognized for our rich history of signature projects and our ability to create and execute complex development plans and assignments. 
